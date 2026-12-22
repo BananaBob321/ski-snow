@@ -1,3 +1,3 @@
-398 of 481 resorts done (daily averages kept for 254); stopped: daily limit
-2026-12-21T06:02:41.064Z
-last: Daily budget reached (9106 of 9500 weighted calls used today) @398
+406 of 481 resorts done (daily averages kept for 262); stopped: daily limit
+2026-12-22T06:56:43.680Z
+last: Daily budget reached (9126 of 9500 weighted calls used today) @406
